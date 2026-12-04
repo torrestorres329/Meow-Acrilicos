@@ -1,0 +1,303 @@
+
+/* ESTILO GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5eee5;
+    color: #292323;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    background-color: #fffaf5;
+    text-align: center;
+    padding: 30px 15px;
+    border-bottom: 2px solid #ead3d2;
+}
+
+.encabezado h1 {
+    color: #292323;
+    font-size: 38px;
+    letter-spacing: 1px;
+}
+
+.encabezado p {
+    color: #a66f79;
+    margin-top: 5px;
+}
+
+.encabezado nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-top: 22px;
+}
+
+.encabezado nav a {
+    color: #292323;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.encabezado nav a:hover {
+    color: #d58b9c;
+}
+
+/* BIENVENIDA */
+.bienvenida {
+    background: linear-gradient(135deg, #f3dfdf, #f8eee5);
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.bienvenida-contenido {
+    max-width: 750px;
+    margin: auto;
+}
+
+.frase {
+    color: #a66f79;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.bienvenida h2 {
+    font-size: 38px;
+    margin: 18px 0;
+    color: #292323;
+}
+
+.bienvenida-contenido > p:not(.frase) {
+    color: #625555;
+    margin-bottom: 25px;
+}
+
+/* BOTONES */
+.boton {
+    display: inline-block;
+    background-color: #d995a5;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+}
+
+.boton:hover {
+    background-color: #bd7185;
+    transform: translateY(-2px);
+}
+
+/* CATÁLOGO */
+.catalogo {
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.catalogo h2,
+.nosotros h2,
+.contacto h2 {
+    font-size: 30px;
+    color: #292323;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    color: #806d6d;
+    margin-bottom: 25px;
+}
+
+.buscador {
+    max-width: 450px;
+    margin: 25px auto 35px;
+}
+
+.buscador input {
+    width: 100%;
+    padding: 13px 18px;
+    border: 1px solid #dfb9c1;
+    border-radius: 25px;
+    font-size: 15px;
+    outline: none;
+    background-color: #fffaf7;
+}
+
+.buscador input:focus {
+    border-color: #d58b9c;
+    box-shadow: 0 0 6px #e8c1ca;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 28px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.producto {
+    background-color: #fffaf7;
+    padding: 18px;
+    border-radius: 18px;
+    border: 1px solid #ead3d2;
+    box-shadow: 0 5px 18px rgba(80, 50, 50, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(80, 50, 50, 0.13);
+}
+
+.producto img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+.producto h3 {
+    color: #292323;
+    margin: 12px 0 5px;
+}
+
+.producto p {
+    color: #766565;
+    margin-bottom: 8px;
+}
+
+.producto .precio {
+    color: #b86e83;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+/* SOBRE NOSOTROS */
+.nosotros {
+    background-color: #fffaf5;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.nosotros-contenido {
+    max-width: 750px;
+    margin: auto;
+}
+
+.nosotros p {
+    color: #655858;
+    margin: 15px 0;
+}
+
+/* CONTACTO */
+.contacto {
+    background-color: #f1dddd;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.contacto p {
+    color: #655858;
+    margin: 12px 0;
+}
+
+.instagram-text strong {
+    color: #b86e83;
+}
+
+/* MENSAJE SIN RESULTADOS */
+.sin-resultados {
+    grid-column: 1 / -1;
+    color: #806d6d;
+    padding: 25px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #292323;
+    color: #fffaf5;
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 14px;
+}
+
+/* DISEÑO PARA CELULARES */
+@media (max-width: 600px) {
+    .encabezado h1 {
+        font-size: 30px;
+    }
+
+    .encabezado nav {
+        gap: 12px;
+    }
+
+    .bienvenida {
+        padding: 60px 18px;
+    }
+
+    .bienvenida h2 {
+        font-size: 29px;
+    }
+
+    .catalogo h2,
+    .nosotros h2,
+    .contacto h2 {
+        font-size: 25px;
+    }
+
+    .producto img {
+        height: 210px;
+    }
+}
+
+/* LOGO Y NOMBRE DE LA MARCA */
+.marca {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 10px;
+}
+
+.logo {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.marca h1 {
+    margin: 0;
+}
+
+.marca p {
+    margin-top: 5px;
+}
+
+@media (max-width: 600px) {
+    .marca {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .logo {
+        width: 95px;
+        height: 95px;
+    }
+}
