@@ -37,7 +37,29 @@ const productos = [
         imagen: "imagenes/PACMAN.JPG.jpeg",
         disponible: true
     }
+        ,
+    {
+        nombre: "Aretes Murciélago",
+        precio: 1000,
+        descripcion: "Diseño de murciélago en acrílico.",
+imagen: "imagenes/murcielago.jpg.jpeg",      
+  disponible: true
+    },
+    {
+        nombre: "Aretes Gato",
+        precio: 1000,
+        descripcion: "Diseño de gatito en acrílico.",
+imagen: "imagenes/gato.jpg.jpeg",      
+  disponible: true
+    },
+    {
+        nombre: "Aretes Carta con Corazón",
+        precio: 1000,
+        descripcion: "Diseño de carta con corazón en acrílico.",
+imagen: "imagenes/carta-corazon.jpg.jpeg",        disponible: true
+    }
 ];
+
 
 const contenedor = document.getElementById("productos");
 const buscador = document.getElementById("buscarProducto");
